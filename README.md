@@ -1,81 +1,150 @@
-![Alaa Saber — Engineering ideas into real systems](./assets/profile-banner.svg)
+![Alaa Saber — AI, hardware and software engineering portfolio](./assets/profile-banner.svg)
 
 <div align="center">
 
-**Founder of BuildX HUE · Artificial Intelligence Student · Robotics & Software Developer**
+[![BuildX HUE](https://img.shields.io/badge/BuildX_HUE-Founder-167D6C?style=for-the-badge)](https://buildxhue.com)
+[![University](https://img.shields.io/badge/Horus_University-AI_Student-355D91?style=for-the-badge)](https://buildxhue.com)
+[![Repositories](https://img.shields.io/badge/GitHub-Explore_my_work-24292f?style=for-the-badge&logo=github)](https://github.com/Alaa2134?tab=repositories)
 
-Horus University – Egypt
-
-[**BuildX HUE**](https://buildxhue.com) &nbsp; / &nbsp; [**Explore my repositories**](https://github.com/Alaa2134?tab=repositories)
+[Projects](#selected-work) · [Skills](#engineering-toolkit) · [Robotics](#hardware-lab) · [Leadership](#leadership--recognition)
 
 </div>
 
-## From ideas to working systems
+## An idea is only the beginning.
 
-I'm Alaa, an AI student and hands-on developer from Egypt. My work brings together software, electronics and mechanical prototyping — from building ESP32-powered devices and robots to developing full-stack platforms and mobile applications.
+I am an Artificial Intelligence undergraduate at Horus University, Egypt, a hands-on software and robotics developer, and the founder of **BuildX HUE**.
 
-I founded **BuildX HUE** to create a practical engineering community where students learn by building, experimenting and competing. I enjoy taking ownership of projects from the first sketch to a working prototype, and bringing technical teams together around a shared goal.
+I build across the entire prototyping cycle: identifying a problem, designing a system, integrating electronics and mechanical parts, developing its software, and testing it in the real world. I also organize technical learning experiences and help student teams turn ideas into competition projects.
 
-## What I've built
+![BuildX community and competition milestones](./assets/profile-impact.svg)
 
-| Project | Engineering focus |
+## Selected work
+
+| Project | What I build |
 | :--- | :--- |
-| **[Buma / RoadShield](https://github.com/Alaa2134/roadshield-ai)** | AI-assisted road infrastructure platform: damage detection, geospatial reporting, maintenance planning and budgeting. Web and mobile development. |
-| **[BuildX HUE](https://github.com/Alaa2134/hue-robohub)** | Bilingual community platform for events, student training, attendance, portfolios and administration. [Live website ↗](https://buildxhue.com) |
-| **[BuildX Smart Guard](https://github.com/Alaa2134/buildx-smart-guard)** | Educational IoT prototype connecting ESP32-C3 sensors and local alerts to Android and web interfaces via BLE, Wi-Fi and cloud services. |
-| **[HORUS OS](https://github.com/Alaa2134/horus-edu-os)** | Linux-based educational operating system project for AI and embedded development. |
-| **[Gemini Screen Navigator](https://github.com/Alaa2134/gemini-screen-navigator)** | Multimodal desktop automation agent using visual perception, planning and verification. |
-| **Horus Numerical Solver** | Interactive numerical methods platform built with a university competition team. |
-| **ReGround** | Smart waste-management prototype developed for the Green Loop competition. |
+| **[Buma / RoadShield](https://github.com/Alaa2134/roadshield-ai)** — Applied AI / Geospatial | A road-maintenance intelligence platform in development, combining road-damage detection, maps, inspection workflows, budgeting and cost estimation. Web, Android and iOS architecture. |
+| **[BuildX HUE](https://github.com/Alaa2134/hue-robohub)** — Full-stack / EdTech | Bilingual community website and student platform for events, workshops, attendance, assessments, applications and administration. [Visit the platform](https://buildxhue.com). |
+| **[BuildX Smart Guard](https://github.com/Alaa2134/buildx-smart-guard)** — IoT / Embedded | ESP32-C3 educational environmental monitoring prototype with local alerts, native Android, a web dashboard, BLE, Wi-Fi and cloud integration. Not certified safety equipment. |
+| **[HORUS OS](https://github.com/Alaa2134/horus-edu-os)** — Linux / Education | Ubuntu-based operating system project for AI education and embedded development. |
+| **[Gemini Screen Navigator](https://github.com/Alaa2134/gemini-screen-navigator)** — Multimodal AI | Desktop automation using screen perception, action planning and verification. |
+| **Horus Numerical Solver** — Scientific computing | Interactive numerical-methods solver covering roots, linear systems, interpolation and differentiation; a university competition team project. |
+| **ReGround** — Sustainability / Hardware | Smart university waste-management prototype with ESP32, sensors, actuators and monitoring. |
 
-## Beyond the code
+## Engineering toolkit
 
-| | Milestone |
-| :--- | :--- |
-| **Community** | Founder of BuildX HUE — a student community that grew to more than 320 members. |
-| **Competition** | 3rd place — HUE AI Competition 2025/2026, Horus Numerical Solver. |
-| **Innovation** | 1st place — internal Green Loop qualifiers, ReGround. |
-| **Education** | Faculty of Artificial Intelligence, Horus University – Egypt. |
+Technologies I have used, studied or worked with through university, personal prototypes and team projects. This is a practical skill map, not a claim of mastery in every tool.
 
-## My engineering toolkit
-
-**AI & programming**
+### 01 / Programming & software engineering
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-374151?style=flat-square&logo=opencv&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-
-**Robotics & embedded systems**
-
-![ESP32](https://img.shields.io/badge/ESP32-262626?style=flat-square&logo=espressif&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
-![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
-
-**Web, mobile & backend**
-
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/Java-BC4A25?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-355D91?style=flat-square)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+
+Algorithms, data structures, debugging, object-oriented programming, documentation, numerical methods and software integration.
+
+### 02 / Artificial intelligence & scientific computing
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-475569?style=flat-square&logo=opencv&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Colab](https://img.shields.io/badge/Google_Colab-E8710A?style=flat-square&logo=googlecolab&logoColor=white)
+
+Computer vision, image processing, object detection, machine-learning workflows, dataset preparation, model training and evaluation, multimodal AI, API-based AI integration, numerical root finding, linear systems, interpolation and finite differences.
+
+### 03 / Web, mobile & product development
+
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-0F766E?style=flat-square&logo=tailwindcss&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-252525?style=flat-square&logo=expo)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
+
+Responsive interfaces, Arabic/English localization, RTL layouts, admin dashboards, authentication flows, forms, mobile app integration and product prototyping. Team/project exposure includes Kotlin and Jetpack Compose.
+
+### 04 / Backend, data & cloud
+
 ![Supabase](https://img.shields.io/badge/Supabase-237A57?style=flat-square&logo=supabase&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-EF6C00?style=flat-square&logo=firebase&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-333333?style=flat-square&logo=flask&logoColor=white)
 
-**Development & prototyping**
+Relational database design, REST API integration, authentication, cloud storage, realtime data, role-based access, PostgreSQL RLS and geospatial data workflows (PostGIS, interactive maps).
+
+### 05 / Embedded systems & IoT
+
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-262626?style=flat-square&logo=espressif&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![ROS2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
+
+Microcontroller programming, GPIO, ADC, PWM, UART, I2C, sensor calibration, BLE, Bluetooth serial, Wi-Fi, cloud-connected devices, motor drivers, servo control, local displays, alarms and firmware troubleshooting. Hardware integration with ESP32-CAM, ESP32-C3, Arduino Uno/Nano/Mega and Raspberry Pi.
+
+### 06 / Robotics, control & mechatronics
+
+Mobile robots, line following, sprint and sumo robot prototypes, robotic arms, multi-servo systems, hexapod prototyping, self-balancing robot experiments, PID concepts, obstacle sensing, autonomous robot development and ROS 2 learning.
+
+Hands-on work with DC motors, steppers, servos, encoders where applicable, IMUs, infrared and ultrasonic sensors, H-bridges and PWM drivers.
+
+### 07 / Digital fabrication & electronics
+
+![Klipper](https://img.shields.io/badge/Klipper-343A40?style=flat-square)
+![Marlin](https://img.shields.io/badge/Marlin_Firmware-355D91?style=flat-square)
+![3D Printing](https://img.shields.io/badge/FDM_3D_Printing-167D6C?style=flat-square)
+
+FDM printing, printer maintenance and modifications, slicing, calibration, mechanical assembly, electronic wiring, power distribution, buck converters, hotend and cooling upgrades, firmware configuration, bed leveling, Z-offset tuning and rapid prototype fabrication.
+
+### 08 / DevOps, systems & networking
 
 ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![3D Printing](https://img.shields.io/badge/3D_Printing-237A57?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-## Let's build something meaningful
+Git workflows, CI/CD, automated builds, release packaging, deployment troubleshooting, Linux shell, networking fundamentals, remote access, Docker environments, web hosting and cloud development workflows.
 
-I'm interested in engineering internships, applied AI, robotics research, technical collaborations and student innovation partnerships.
+## Hardware lab
 
-- Community: [BuildX HUE](https://buildxhue.com)
-- Code: [Alaa2134](https://github.com/Alaa2134)
+| Area | Hands-on platforms and components |
+| :--- | :--- |
+| Controllers | ESP32, ESP32-C3, ESP32-CAM, Arduino Uno/Nano/Mega, Raspberry Pi 4/5 |
+| Motion | L298N, TB6612FNG, A4988, ULN2003, PCA9685, DC motors, stepper motors, servos |
+| Sensing | MPU6050, ADXL345, HC-SR04, DHT11, IR, LDR, analog smoke sensors |
+| Interfaces | OLED SSD1306, LCD1602, GC9A01 TFT, BLE, Wi-Fi, serial monitor |
+| Fabrication | ELEGOO Neptune 3 Plus, Klipper, Mainsail, Moonraker, Marlin, RAMPS 1.4 |
+
+## Leadership & recognition
+
+- **Founder, BuildX HUE** — a university student community focused on robotics, embedded systems and AI; grew to 320+ members.
+- Organizing technical training, beginner workshops, student teams, technical demonstrations and competition participation.
+- **3rd place — HUE AI Competition 2025/2026**, Horus Numerical Solver.
+- **1st place — internal Green Loop qualifiers**, ReGround.
+- Exhibition and robotics competition participation, community partnerships and technical outreach.
+
+Leadership skills: team coordination, workshop planning, technical mentoring, project planning, event organization, partnership outreach, presentation and technical communication.
+
+## Currently exploring
+
+- Applied computer vision and road-infrastructure intelligence.
+- Autonomous robots, ROS 2 and connected embedded systems.
+- Reliable, maintainable full-stack and mobile products.
+- Student innovation, hands-on engineering education and research collaborations.
+
+## Connect & collaborate
+
+I am interested in engineering internships, applied AI, robotics, IoT, open-source projects and university innovation partnerships.
+
+**[BuildX HUE website](https://buildxhue.com)** · **[GitHub repositories](https://github.com/Alaa2134?tab=repositories)**
 
 <details>
 <summary>Additional repository documentation</summary>
@@ -88,6 +157,6 @@ I'm interested in engineering internships, applied AI, robotics research, techni
 
 <div align="center">
 
-**Build. Test. Iterate.**
+**Design the system. Build the prototype. Test the idea. Make it better.**
 
 </div>
