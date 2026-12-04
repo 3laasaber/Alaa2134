@@ -2,7 +2,7 @@
 <title id="t">Alaa Saber — Engineer. Builder. Community founder.</title><desc id="d">Custom dark engineering portfolio banner with a circuit diagram and personal monogram.</desc>
 <defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#294252" stroke-width=".7"/></pattern><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0a1925"/><stop offset="1" stop-color="#101e2c"/></linearGradient><linearGradient id="ac"><stop stop-color="#5ae6bd"/><stop offset="1" stop-color="#83aaf5"/></linearGradient></defs>
 <rect width="1200" height="390" rx="20" fill="url(#bg)"/><rect x="1" y="1" width="1198" height="388" rx="20" fill="url(#grid)" opacity=".38" stroke="#30495a"/><path d="M44 58V332" stroke="url(#ac)" stroke-width="4"/>
-<g font-family="Arial,Helvetica,sans-serif"><text x="69" y="63" fill="#69e0ba" font-size="15" letter-spacing="4">ALAA2134 / ENGINEERING PORTFOLIO</text>
+<g font-family="Arial,Helvetica,sans-serif"><text x="69" y="63" fill="#69e0ba" font-size="15" letter-spacing="4">3laasaber / ENGINEERING PORTFOLIO</text>
 <text x="64" y="155" font-size="90" font-weight="700" fill="#f4f7fa" letter-spacing="-4">Alaa Saber</text><text x="70" y="209" fill="#b6c9d9" font-size="28">Building at the intersection of</text><text x="70" y="246" fill="#f4f7fa" font-size="28" font-weight="700">intelligence, hardware &amp; software.</text>
 <g font-size="15" fill="#b5c9d8"><circle cx="78" cy="298" r="5" fill="#69e0ba"/><text x="94" y="304">Founder, BuildX HUE</text><circle cx="326" cy="298" r="5" fill="#83aaf5"/><text x="342" y="304">AI student, Horus University</text></g>
 <text x="70" y="353" fill="#69e0ba" font-size="13" letter-spacing="3">EGYPT  /  DESIGN • BUILD • TEST • ITERATE</text></g>
