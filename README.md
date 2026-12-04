@@ -4,7 +4,7 @@
 
 [![BuildX HUE](https://img.shields.io/badge/BuildX_HUE-Founder-167D6C?style=for-the-badge)](https://buildxhue.com)
 [![University](https://img.shields.io/badge/Horus_University-AI_Student-355D91?style=for-the-badge)](https://buildxhue.com)
-[![Repositories](https://img.shields.io/badge/GitHub-Explore_my_work-24292f?style=for-the-badge&logo=github)](https://github.com/Alaa2134?tab=repositories)
+[![Repositories](https://img.shields.io/badge/GitHub-Explore_my_work-24292f?style=for-the-badge&logo=github)](https://github.com/3laasaber?tab=repositories)
 
 [Projects](#selected-work) · [Skills](#engineering-toolkit) · [Robotics](#hardware-lab) · [Leadership](#leadership--recognition)
 
@@ -22,11 +22,11 @@ I build across the entire prototyping cycle: identifying a problem, designing a 
 
 | Project | What I build |
 | :--- | :--- |
-| **[Buma / RoadShield](https://github.com/Alaa2134/roadshield-ai)** — Applied AI / Geospatial | A road-maintenance intelligence platform in development, combining road-damage detection, maps, inspection workflows, budgeting and cost estimation. Web, Android and iOS architecture. |
-| **[BuildX HUE](https://github.com/Alaa2134/hue-robohub)** — Full-stack / EdTech | Bilingual community website and student platform for events, workshops, attendance, assessments, applications and administration. [Visit the platform](https://buildxhue.com). |
-| **[BuildX Smart Guard](https://github.com/Alaa2134/buildx-smart-guard)** — IoT / Embedded | ESP32-C3 educational environmental monitoring prototype with local alerts, native Android, a web dashboard, BLE, Wi-Fi and cloud integration. Not certified safety equipment. |
-| **[HORUS OS](https://github.com/Alaa2134/horus-edu-os)** — Linux / Education | Ubuntu-based operating system project for AI education and embedded development. |
-| **[Gemini Screen Navigator](https://github.com/Alaa2134/gemini-screen-navigator)** — Multimodal AI | Desktop automation using screen perception, action planning and verification. |
+| **[Buma / RoadShield](https://github.com/3laasaber/roadshield-ai)** — Applied AI / Geospatial | A road-maintenance intelligence platform in development, combining road-damage detection, maps, inspection workflows, budgeting and cost estimation. Web, Android and iOS architecture. |
+| **[BuildX HUE](https://github.com/3laasaber/hue-robohub)** — Full-stack / EdTech | Bilingual community website and student platform for events, workshops, attendance, assessments, applications and administration. [Visit the platform](https://buildxhue.com). |
+| **[BuildX Smart Guard](https://github.com/3laasaber/buildx-smart-guard)** — IoT / Embedded | ESP32-C3 educational environmental monitoring prototype with local alerts, native Android, a web dashboard, BLE, Wi-Fi and cloud integration. Not certified safety equipment. |
+| **[HORUS OS](https://github.com/3laasaber/horus-edu-os)** — Linux / Education | Ubuntu-based operating system project for AI education and embedded development. |
+| **[Gemini Screen Navigator](https://github.com/3laasaber/gemini-screen-navigator)** — Multimodal AI | Desktop automation using screen perception, action planning and verification. |
 | **Horus Numerical Solver** — Scientific computing | Interactive numerical-methods solver covering roots, linear systems, interpolation and differentiation; a university competition team project. |
 | **ReGround** — Sustainability / Hardware | Smart university waste-management prototype with ESP32, sensors, actuators and monitoring. |
 
@@ -144,7 +144,7 @@ Leadership skills: team coordination, workshop planning, technical mentoring, pr
 
 I am interested in engineering internships, applied AI, robotics, IoT, open-source projects and university innovation partnerships.
 
-**[BuildX HUE website](https://buildxhue.com)** · **[GitHub repositories](https://github.com/Alaa2134?tab=repositories)**
+**[BuildX HUE website](https://buildxhue.com)** · **[GitHub repositories](https://github.com/3laasaber?tab=repositories)**
 
 <details>
 <summary>Additional repository documentation</summary>
