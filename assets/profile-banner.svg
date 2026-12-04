@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Alaa Saber — Engineering ideas into real systems</title><desc id="desc">A personal engineering portfolio banner with circuit traces and a robotics-inspired monogram.</desc>
+<rect width="1200" height="300" rx="18" fill="#101c2a"/>
+<g stroke="#294254" stroke-width="1" opacity=".75"><path d="M0 48H1200M0 96H1200M0 144H1200M0 192H1200M0 240H1200M0 288H1200"/><path d="M48 0V300M96 0V300M144 0V300M192 0V300M240 0V300M288 0V300M336 0V300M384 0V300M432 0V300M480 0V300M528 0V300M576 0V300M624 0V300M672 0V300M720 0V300M768 0V300M816 0V300M864 0V300M912 0V300M960 0V300M1008 0V300M1056 0V300M1104 0V300M1152 0V300"/></g>
+<rect x="46" y="40" width="6" height="220" rx="3" fill="#62dfba"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="76" y="72" fill="#62dfba" font-size="17" letter-spacing="4">PERSONAL ENGINEERING PORTFOLIO</text><text x="72" y="150" fill="#f3f8fc" font-size="76" font-weight="700">Alaa Saber</text><text x="76" y="197" fill="#b3c8d7" font-size="27">Engineering ideas into real systems.</text><text x="76" y="244" fill="#62dfba" font-size="17" letter-spacing="2">AI  /  ROBOTICS  /  EMBEDDED  /  FULL-STACK</text></g>
+<g fill="none" stroke="#62dfba" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M852 75h56l34 34h36M852 225h56l34-34h36M1128 75h-35l-34 34h-18M1128 225h-35l-34-34h-18"/><circle cx="850" cy="75" r="5"/><circle cx="850" cy="225" r="5"/><circle cx="1130" cy="75" r="5"/><circle cx="1130" cy="225" r="5"/><rect x="952" y="90" width="116" height="120" rx="18" fill="#172d3a"/><path d="M975 174l25-52 25 52m-40-18h30M1047 129h-14v19h14v20h-14"/></g>
+<text x="1010" y="259" fill="#b3c8d7" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" letter-spacing="3">BUILD · TEST · ITERATE</text>
+</svg>
